@@ -1,0 +1,34 @@
+body {
+    background: #02133A;
+}
+
+.glass-card {
+    backdrop-filter: blur(10px);
+    transition: all .3s ease;
+}
+
+.glass-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(0, 136, 255, 0.3);
+}
+
+.menu-btn {
+    transition: all .3s ease;
+}
+
+.menu-btn:hover {
+    transform: translateX(5px);
+    background: #D2FFEA;
+}
+
+.chart-bar {
+    animation: grow 1.2s ease forwards;
+    transform-origin: bottom;
+    scale: 1 0;
+}
+
+@keyframes grow {
+    to {
+        scale: 1 1;
+    }
+}
